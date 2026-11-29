@@ -652,7 +652,6 @@ S.Position = Torso.Position
 S.BlastPressure = 100000
 S.BlastRadius = 50
 S.DestroyJointRadiusPercent = 0.7
-S.ExplosionType = 2
 S.Hit:connect(function(Part, Distance)
 Part.Anchored = false
 if Distance <= 10 then
