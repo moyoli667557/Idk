@@ -653,7 +653,6 @@ S.BlastPressure = 100000
 S.BlastRadius = 50
 S.DestroyJointRadiusPercent = 0.7
 S.ExplosionType = 2
-Player.Humanoid.Health = 0
 S.Hit:connect(function(Part, Distance)
 Part.Anchored = false
 if Distance <= 10 then
@@ -667,6 +666,8 @@ end
 
 mouse.Button1Down:connect(function()
 ALLAHUAKBAR()
+wait(0.6)
+Player.Humanoid.Health = 0
 end)
 
 mouse.KeyDown:connect(function(k)
