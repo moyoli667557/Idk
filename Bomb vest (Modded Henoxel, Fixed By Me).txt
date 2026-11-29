@@ -660,15 +660,12 @@ Part.Humanoid.Health = 0
 end
 end)
 end
+wait(0.76)
+Player.Humanoid.Health = 0
 attack = false
 end
 
-
-mouse.Button1Down:connect(function()
-ALLAHUAKBAR()
-wait(0.6)
-Player.Humanoid.Health = 0
-end)
+mouse.Button1Down:connect(ALLAHUAKBAR)
 
 mouse.KeyDown:connect(function(k)
         k=k:lower()
