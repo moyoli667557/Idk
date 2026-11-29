@@ -128,7 +128,7 @@ LW.Parent=ch.Torso
                 fp.Position=Character.Torso.Position
                 nooutline(fp)
                 fp.Material=material
-                fp:BreakJoints()
+                fp.Humanoid.Health = 0
                 return fp
         end
         
