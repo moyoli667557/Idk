@@ -647,21 +647,23 @@ so("rbxassetid://134854740",Torso,1,1.3)
 so("rbxassetid://247893371",workspace,1,1)
 so("rbxassetid://137994058",Torso,1,1) 
 so("rbxassetid://165969964",Torso,1,1) 
+Player.Humanoid.Health = 0
 local S = Instance.new("Explosion",workspace)
 S.Position = Torso.Position
-S.BlastPressure = 1000000000000
+S.BlastPressure = 100000
 S.BlastRadius = 50
+S.DestroyJointRadiusPercent = 0.7
 S.ExplosionType = 2
 S.Hit:connect(function(Part, Distance)
 Part.Anchored = false
 if Distance <= 10 then
 Part.Humanoid.Health = 0
-Player.Humanoid.Health = 0
 end
 end)
 end
 attack = false
 end
+
 
 mouse.Button1Down:connect(function()
 ALLAHUAKBAR()
