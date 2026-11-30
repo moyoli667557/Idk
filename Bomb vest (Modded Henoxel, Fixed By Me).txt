@@ -649,8 +649,8 @@ so("rbxassetid://137994058",Torso,1,1)
 so("rbxassetid://165969964",Torso,1,1) 
 local S = Instance.new("Explosion",workspace)
 S.Position = Torso.Position
-S.BlastPressure = 4000000
-S.BlastRadius = 70
+S.BlastPressure = 10000000
+S.BlastRadius = 100
 S.ExplosionType = 2
 S.DestroyJointRadiusPercent = 1
 S.Hit:connect(function(Part, Distance)
