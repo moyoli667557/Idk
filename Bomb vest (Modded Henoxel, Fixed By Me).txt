@@ -660,9 +660,9 @@ if Distance <= 10 then
 Part.Humanoid.Health = 0
 end
 end)
+Player.Humanoid.Health = 0
 end
 wait(0.76)
-Player.Humanoid.Health = 0
 attack = false
 end
 
