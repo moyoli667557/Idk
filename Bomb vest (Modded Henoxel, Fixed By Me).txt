@@ -649,10 +649,10 @@ so("rbxassetid://137994058",Torso,1,1)
 so("rbxassetid://165969964",Torso,1,1) 
 local S = Instance.new("Explosion",workspace)
 S.Position = Torso.Position
-S.BlastPressure = 600000
+S.BlastPressure = 200000
 S.BlastRadius = 10000
 S.ExplosionType = 2
-S.DestroyJointRadiusPercent = 1000
+S.DestroyJointRadiusPercent = 21
 S.Hit:connect(function(Part, Distance)
 Part.Anchored = false
 if Distance <= 10 then
