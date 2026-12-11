@@ -1,6 +1,3 @@
--- //PointCoded's Edit Of The Titan Script\\ --
--- //Old\\ --
-
 local p = game.Players.LocalPlayer
 local char = p.Character
 local mouse = p:GetMouse()
